@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>Welcome {{ user.name | default("Guest") }}</h1>
+
+{% if user.age >= 18 %}
+    <p>You are an adult</p>
+{% else %}
+    <p>You are under 18</p>
+{% endif %}
+
+<h2>Skills</h2>
+<ul>
+{% for skill in skills %}
+    <li>{{ skill | upper }}</li>
+{% endfor %}
+</ul>
+
+{% if user.is_admin %}
+    <p><strong>Admin access enabled</strong></p>
+{% endif %}
+{% endblock %}

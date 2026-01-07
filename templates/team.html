@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Team{% endblock %}
+
+{% block content %}
+<h1>Our Team</h1>
+
+<ul>
+{% for member in members %}
+    <li>
+        {{ member.name }} : {{ member.role }}
+
+        {% if member.active %}
+            ,Active
+        {% else %}
+            ,Not Active
+        {% endif %}
+    </li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+header, footer {
+    background: #640303;
+    color: white;
+    padding: 10px;
+}
+
+main {
+    padding: 20px;
+}
